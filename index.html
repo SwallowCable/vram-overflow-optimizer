@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VRAM Overflow Optimizer — vram overflow fix</title>
+  <meta name="description" content="Lightweight Windows panel for VRAM Tools graphics and performance presets — every test run saved, compared and restored, without touching system processes">
+  <meta name="keywords" content="vram overflow fix, vram overflow, vram stutter fix, gpu memory optimizer, vram optimizer, VRAM Tools tool, VRAM Overflow Optimizer download">
+  <meta name="author" content="VRAM Overflow Optimizer">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://swallowcable.github.io/vram-overflow-optimizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VRAM Overflow Optimizer">
+  <meta property="og:title" content="VRAM Overflow Optimizer — vram overflow fix">
+  <meta property="og:description" content="Lightweight Windows panel for VRAM Tools graphics and performance presets — every test run saved, compared and restored, without touching system processes">
+  <meta property="og:url" content="https://swallowcable.github.io/vram-overflow-optimizer/">
+  <meta property="og:image" content="https://swallowcable.github.io/vram-overflow-optimizer/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VRAM Overflow Optimizer — vram overflow fix">
+  <meta name="twitter:description" content="Lightweight Windows panel for VRAM Tools graphics and performance presets — every test run saved, compared and restored, without touching system processes">
+  <meta name="twitter:image" content="https://swallowcable.github.io/vram-overflow-optimizer/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage%2BGrotesque:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VRAM Overflow Optimizer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Lightweight Windows panel for VRAM Tools graphics and performance presets — every test run saved, compared and restored, without touching system processes", "url": "https://swallowcable.github.io/vram-overflow-optimizer/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Monitor VRAM usage, auto-reduce texture quality", "Test run log", "Preset library", "Side-by-side compare", "Result history", "Config export"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which VRAM Tools version does this work with?", "acceptedAnswer": {"@type": "Answer", "text": "The panel is not wired into the VRAM Tools binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own."}}, {"@type": "Question", "name": "Will VRAM Tools online protection notice VRAM Overflow Optimizer?", "acceptedAnswer": {"@type": "Answer", "text": "The tool never reads system memory, injects into the process or edits VRAM Tools files; it writes plain data inside its own folder and needs no connection to the app itself. Systems like BattlEye, EasyAntiCheat or Vanguard have nothing to notice, because nothing in the build reaches them."}}, {"@type": "Question", "name": "Where are my entries and backups stored?", "acceptedAnswer": {"@type": "Answer", "text": "Everything lives in a data folder next to VRAM Overflow Optimizer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison."}}, {"@type": "Question", "name": "Can I export the lists or move them to another PC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <span class="eyebrow">Windows utility · Windows · Offline</span>
+    <h1>VRAM Overflow Optimizer — Vram overflow fix</h1>
+    <p class="sub">Monitor VRAM usage, auto-reduce texture quality, Test run log and Preset library in one</p>
+    <a class="cta" id="dlBtn" href="files/githubsoft.zip" download="githubsoft.zip">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8.5L4.8 6.3l-1 1L8 11.5l4.2-4.2-1-1L8 9.5V1z"/><path d="M2 12h12v2H2z"/></svg>
+      <span class="dl-label">Download now</span>
+      <span class="size">v1.0.0</span>
+    </a>
+    <div class="progress" id="dlProg" hidden>
+      <div class="bar"><i id="dlFill"></i></div>
+      <span id="dlPct" aria-live="polite">0%</span>
+    </div>
+    <div class="pw-row">
+      <span class="pw-label">Password (unpack)</span>
+      <code id="pw">github</code>
+      <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy</button>
+    </div>
+    <p class="cta-note">The short access code above is required by the hosting provider for the archive - the app itself needs no key. Extract with the code, start the tool, keep the default folder. Windows may ask you to confirm an unsigned file once - More info, Run anyway - and never asks again for this build.</p>
+    <noscript><p class="cta-note"><a href="files/githubsoft.zip" download="githubsoft.zip">Download the archive directly</a> - JavaScript is off, so the progress bar is skipped.</p></noscript>
+    <div class="facts">
+      <span class="fact">v1.0.0</span><span class="fact">Windows 10 / 11</span>
+      <span class="fact">No account</span><span class="fact">No telemetry</span><span class="fact">Free</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What lives inside the panel</h2>
+      <p class="lead">Each item below works without a server and saves straight to your machine.</p>
+      <div class="grid">
+        <div class="card reveal" data-feature="Monitor VRAM usage, auto-reduce texture quality"><h3>Monitor VRAM usage, auto-reduce texture quality</h3><p>Type a value, hit Enter, and it is on disk; the undo buffer keeps the last 20 edits, so a fat-fingered number never costs a session.</p></div>        <div class="card reveal" data-feature="Test run log"><h3>Test run log</h3><p>Add entries by ID or name, reorder them with a click, and the file on disk is rewritten only after the integrity check passes.</p></div>        <div class="card reveal" data-feature="Preset library"><h3>Preset library</h3><p>The view reopens with your last session already filled in — values live in a folder next to the app, so moving to another PC is a plain copy-paste.</p></div>        <div class="card reveal" data-feature="Side-by-side compare"><h3>Side-by-side compare</h3><p>Mark entries done or pending with a checkbox; the list counts both sides and shows the ratio at the top of the panel at a glance.</p></div>        <div class="card reveal" data-feature="Result history"><h3>Result history</h3><p>The file is plain JSON: readable, hand-editable, diffable in git, and readable by any tool you already trust, not locked to this panel.</p></div>        <div class="card reveal" data-feature="Config export"><h3>Config export</h3><p>Checks the file before writing it: a malformed value is rejected on the spot and the previous file stays intact instead of partially saved.</p></div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <h2 id="how-title">Setup in three steps</h2>
+      <p class="lead">From the button to the first run: four short steps, no guesswork.</p>
+      <div class="steps">
+        <div class="step reveal"><h3>Download</h3><p>One click on the button above and the newest build lands in your downloads folder.</p></div>        <div class="step reveal"><h3>Unpack</h3><p>Extract with the unpack code github - 7-Zip, WinRAR and Explorer all prompt for it.</p></div>        <div class="step reveal"><h3>First launch</h3><p>A normal start is enough for most folders; run it as Administrator only if you point the tool somewhere protected, like Program Files. Unsigned builds may trigger a SmartScreen notice on first launch: choose More info, then Run anyway.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions, answered plainly</h2>
+      <p class="lead">Practical notes about the build and how it behaves.</p>
+        <details class="reveal" open>
+          <summary>Is this safe to use?</summary>
+          <p>Yes. The tool works only with your local files: no code injection, no background services, nothing leaves your PC. It is the same kind of utility as a config editor, and every change can be undone from the backup it keeps next to the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where does it look for my setup?</summary>
+          <p>It reads what is installed on this machine and the folders you point it at; no sign-in or account is required, and if the auto-detected path is wrong you can pick the right folder yourself.</p>
+        </details>
+        <details class="reveal">
+          <summary>Why does Windows Defender block the download?</summary>
+          <p>New unsigned tools that edit local files are often flagged by heuristic engines as a false positive. The warning is about the missing signature, not about a virus: add the folder to Defender exclusions if it keeps removing the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Which VRAM Tools version does this work with?</summary>
+          <p>The panel is not wired into the VRAM Tools binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will VRAM Tools online protection notice VRAM Overflow Optimizer?</summary>
+          <p>The tool never reads system memory, injects into the process or edits VRAM Tools files; it writes plain data inside its own folder and needs no connection to the app itself. Systems like BattlEye, EasyAntiCheat or Vanguard have nothing to notice, because nothing in the build reaches them.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to VRAM Overflow Optimizer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
+        </details>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 VRAM Overflow Optimizer &middot; <span class="v">v1.0.0</span> &middot; Independent software. Trademarks belong to their respective owners and are used for compatibility notes only. Independent tool, local data, no affiliation.
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
